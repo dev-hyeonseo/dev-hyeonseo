@@ -1,5 +1,5 @@
 ## Android Developer
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=l3urmese)](https://github.com/l3urmese/github-readme-stats)
+[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=hyeonseo-dev)](https://github.com/l3urmese/github-readme-stats)
 
 ### Interest
 - Kotlin
@@ -10,6 +10,6 @@
   
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@ragdoll4799)
 [![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)](https://work-2025.notion.site/2025-2cda2f0eb84d808d87bfd4dac66e15a0?source=copy_link)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ragdoll4799@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hyeonseo.dev@gmail.com)
 
 </div>
